@@ -1,0 +1,5355 @@
+[
+  {
+    "term": "coffee",
+    "comparisonGroup": null,
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 80,
+    "latestIsPartial": true,
+    "average": 77.4,
+    "peakValue": 100,
+    "peakDate": "2026-04-12",
+    "changePercent": 8.6,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "stable",
+    "scale": "own_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": null,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 79,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 76,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 68,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 94,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 95,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 92,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 91,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 87,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 84,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 89,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 83,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 76,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 67,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 80,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=coffee",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-WY",
+        "geoName": "Wyoming",
+        "value": 100
+      },
+      {
+        "geoCode": "US-HI",
+        "geoName": "Hawaii",
+        "value": 46
+      },
+      {
+        "geoCode": "US-KS",
+        "geoName": "Kansas",
+        "value": 41
+      },
+      {
+        "geoCode": "US-DC",
+        "geoName": "District of Columbia",
+        "value": 39
+      },
+      {
+        "geoCode": "US-CO",
+        "geoName": "Colorado",
+        "value": 39
+      },
+      {
+        "geoCode": "US-CA",
+        "geoName": "California",
+        "value": 39
+      },
+      {
+        "geoCode": "US-RI",
+        "geoName": "Rhode Island",
+        "value": 39
+      },
+      {
+        "geoCode": "US-MT",
+        "geoName": "Montana",
+        "value": 39
+      },
+      {
+        "geoCode": "US-OR",
+        "geoName": "Oregon",
+        "value": 36
+      },
+      {
+        "geoCode": "US-TN",
+        "geoName": "Tennessee",
+        "value": 36
+      }
+    ],
+    "relatedQueriesStatus": "ok",
+    "relatedQueriesTop": [
+      {
+        "query": "coffee near me",
+        "value": 100
+      },
+      {
+        "query": "coffee shop",
+        "value": 82
+      },
+      {
+        "query": "coffee maker",
+        "value": 82
+      },
+      {
+        "query": "coffee table",
+        "value": 79
+      },
+      {
+        "query": "coffee shops",
+        "value": 65
+      },
+      {
+        "query": "black coffee",
+        "value": 61
+      },
+      {
+        "query": "coffee cup",
+        "value": 57
+      },
+      {
+        "query": "starbucks coffee",
+        "value": 35
+      },
+      {
+        "query": "coffee machine",
+        "value": 35
+      },
+      {
+        "query": "coffee house",
+        "value": 35
+      },
+      {
+        "query": "coffee bar",
+        "value": 25
+      },
+      {
+        "query": "coffee beans",
+        "value": 24
+      },
+      {
+        "query": "coffee grinder",
+        "value": 23
+      },
+      {
+        "query": "coffee bean",
+        "value": 22
+      },
+      {
+        "query": "coffee mug",
+        "value": 20
+      },
+      {
+        "query": "mushroom coffee",
+        "value": 19
+      },
+      {
+        "query": "coffee creamer",
+        "value": 18
+      },
+      {
+        "query": "coffee cups",
+        "value": 18
+      },
+      {
+        "query": "coffee shops near me",
+        "value": 18
+      },
+      {
+        "query": "coffee pot",
+        "value": 17
+      },
+      {
+        "query": "keurig coffee",
+        "value": 17
+      },
+      {
+        "query": "keurig",
+        "value": 17
+      },
+      {
+        "query": "instant coffee",
+        "value": 17
+      },
+      {
+        "query": "ninja coffee",
+        "value": 15
+      },
+      {
+        "query": "press coffee",
+        "value": 13
+      }
+    ],
+    "relatedQueriesRising": [
+      {
+        "query": "coffee shops nearby",
+        "value": 3900,
+        "isBreakout": false
+      },
+      {
+        "query": "coffeedeets.com",
+        "value": 2900,
+        "isBreakout": false
+      },
+      {
+        "query": "coffee deets",
+        "value": 2600,
+        "isBreakout": false
+      },
+      {
+        "query": "coffee gear coffeedeets.com",
+        "value": 2100,
+        "isBreakout": false
+      },
+      {
+        "query": "caraway coffee maker",
+        "value": 1450,
+        "isBreakout": false
+      },
+      {
+        "query": "best laptops",
+        "value": 1450,
+        "isBreakout": false
+      },
+      {
+        "query": "coffee deets .com",
+        "value": 1450,
+        "isBreakout": false
+      },
+      {
+        "query": "best hiking boots",
+        "value": 1200,
+        "isBreakout": false
+      },
+      {
+        "query": "best travel backpack",
+        "value": 1100,
+        "isBreakout": false
+      },
+      {
+        "query": "best pizza recipe",
+        "value": 1050,
+        "isBreakout": false
+      },
+      {
+        "query": "coffeedeets",
+        "value": 900,
+        "isBreakout": false
+      },
+      {
+        "query": "best budget phone",
+        "value": 900,
+        "isBreakout": false
+      },
+      {
+        "query": "best office chair",
+        "value": 850,
+        "isBreakout": false
+      },
+      {
+        "query": "coffee break gta 6",
+        "value": 750,
+        "isBreakout": false
+      },
+      {
+        "query": "free dunkin coffee promo code today",
+        "value": 700,
+        "isBreakout": false
+      },
+      {
+        "query": "types of coffee coffeedeets.com",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "query": "dunkin free coffee code",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "query": "best running shoes",
+        "value": 500,
+        "isBreakout": false
+      },
+      {
+        "query": "casino deets",
+        "value": 400,
+        "isBreakout": false
+      },
+      {
+        "query": "simply good coffee maker",
+        "value": 250,
+        "isBreakout": false
+      },
+      {
+        "query": "simply good coffee brewer",
+        "value": 250,
+        "isBreakout": false
+      },
+      {
+        "query": "dunkin donuts free coffee code",
+        "value": 200,
+        "isBreakout": false
+      },
+      {
+        "query": "dunkin free coffee",
+        "value": 200,
+        "isBreakout": false
+      },
+      {
+        "query": "tasa coffee roasters",
+        "value": 200,
+        "isBreakout": false
+      },
+      {
+        "query": "glass coffee maker",
+        "value": 200,
+        "isBreakout": false
+      }
+    ],
+    "relatedTopicsStatus": "ok",
+    "relatedTopicsTop": [
+      {
+        "topicId": "/m/02vqfm",
+        "topic": "Coffee",
+        "topicType": "Beverage",
+        "value": 100
+      },
+      {
+        "topicId": "/m/020fb2",
+        "topic": "Cafe",
+        "topicType": "Topic",
+        "value": 13
+      },
+      {
+        "topicId": "/m/07xyvk",
+        "topic": "Coffeemaker",
+        "topicType": "Topic",
+        "value": 8
+      },
+      {
+        "topicId": "/m/0_ftdcx",
+        "topic": "Cup",
+        "topicType": "Topic",
+        "value": 5
+      },
+      {
+        "topicId": "/m/04bcr3",
+        "topic": "Table",
+        "topicType": "Furniture",
+        "value": 5
+      },
+      {
+        "topicId": "/m/078n6m",
+        "topic": "Coffee table",
+        "topicType": "Topic",
+        "value": 4
+      },
+      {
+        "topicId": "/m/05kbv1",
+        "topic": "Iced coffee",
+        "topicType": "Coffee",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01_7l",
+        "topic": "Caffeine",
+        "topicType": "Drug",
+        "value": 3
+      },
+      {
+        "topicId": "/m/018c_r",
+        "topic": "Starbucks",
+        "topicType": "Coffee company",
+        "value": 3
+      },
+      {
+        "topicId": "/g/1hdyx4rvg",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0ctfk",
+        "topic": "Espresso",
+        "topicType": "Coffee",
+        "value": 2
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/02p5f1q",
+        "topic": "Coffee cup",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/02jvh9",
+        "topic": "Mug",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/05bzrs",
+        "topic": "Coffee bean",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/01fp9",
+        "topic": "Bean",
+        "topicType": "Legume",
+        "value": 2
+      },
+      {
+        "topicId": "/m/05lvsg",
+        "topic": "Coffee grinder",
+        "topicType": "Kitchenware",
+        "value": 2
+      },
+      {
+        "topicId": "/g/122hpghb",
+        "topic": "Keurig",
+        "topicType": "Topic",
+        "value": 1
+      }
+    ],
+    "relatedTopicsRising": [
+      {
+        "topicId": "/g/122hpghb",
+        "topic": "Keurig",
+        "topicType": "Topic",
+        "value": 250,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 140,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/05lvsg",
+        "topic": "Coffee grinder",
+        "topicType": "Kitchenware",
+        "value": 80,
+        "isBreakout": false
+      }
+    ],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "matcha",
+    "comparisonGroup": null,
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 67,
+    "latestIsPartial": true,
+    "average": 74.6,
+    "peakValue": 100,
+    "peakDate": "2026-06-21",
+    "changePercent": 3.9,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "stable",
+    "scale": "own_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": null,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 59,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 56,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 64,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 79,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 82,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 94,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 98,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 85,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 91,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 89,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 91,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 92,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 97,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 76,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 79,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 82,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 63,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 54,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 55,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 58,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 64,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 67,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=matcha",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-HI",
+        "geoName": "Hawaii",
+        "value": 100
+      },
+      {
+        "geoCode": "US-WY",
+        "geoName": "Wyoming",
+        "value": 88
+      },
+      {
+        "geoCode": "US-CA",
+        "geoName": "California",
+        "value": 74
+      },
+      {
+        "geoCode": "US-NV",
+        "geoName": "Nevada",
+        "value": 59
+      },
+      {
+        "geoCode": "US-DC",
+        "geoName": "District of Columbia",
+        "value": 53
+      },
+      {
+        "geoCode": "US-WA",
+        "geoName": "Washington",
+        "value": 50
+      },
+      {
+        "geoCode": "US-NY",
+        "geoName": "New York",
+        "value": 49
+      },
+      {
+        "geoCode": "US-AZ",
+        "geoName": "Arizona",
+        "value": 48
+      },
+      {
+        "geoCode": "US-TX",
+        "geoName": "Texas",
+        "value": 48
+      },
+      {
+        "geoCode": "US-KS",
+        "geoName": "Kansas",
+        "value": 46
+      }
+    ],
+    "relatedQueriesStatus": "ok",
+    "relatedQueriesTop": [
+      {
+        "query": "matcha latte",
+        "value": 100
+      },
+      {
+        "query": "matcha me",
+        "value": 90
+      },
+      {
+        "query": "matcha tea",
+        "value": 88
+      },
+      {
+        "query": "matcha near me",
+        "value": 81
+      },
+      {
+        "query": "what is matcha",
+        "value": 69
+      },
+      {
+        "query": "starbucks matcha",
+        "value": 69
+      },
+      {
+        "query": "best matcha",
+        "value": 64
+      },
+      {
+        "query": "matcha green",
+        "value": 61
+      },
+      {
+        "query": "matcha powder",
+        "value": 58
+      },
+      {
+        "query": "matcha coffee",
+        "value": 58
+      },
+      {
+        "query": "how to make matcha",
+        "value": 55
+      },
+      {
+        "query": "matcha caffeine",
+        "value": 52
+      },
+      {
+        "query": "iced matcha",
+        "value": 47
+      },
+      {
+        "query": "matcha green tea",
+        "value": 42
+      },
+      {
+        "query": "green tea",
+        "value": 42
+      },
+      {
+        "query": "matcha set",
+        "value": 33
+      },
+      {
+        "query": "matcha drink",
+        "value": 31
+      },
+      {
+        "query": "ceremonial matcha",
+        "value": 27
+      },
+      {
+        "query": "matcha cafe",
+        "value": 27
+      },
+      {
+        "query": "strawberry matcha",
+        "value": 26
+      },
+      {
+        "query": "matcha ice cream",
+        "value": 25
+      },
+      {
+        "query": "matcha recipe",
+        "value": 24
+      },
+      {
+        "query": "matcha calories",
+        "value": 23
+      },
+      {
+        "query": "how to make matcha latte",
+        "value": 22
+      },
+      {
+        "query": "caffeine in matcha",
+        "value": 21
+      }
+    ],
+    "relatedQueriesRising": [
+      {
+        "query": "grind rail",
+        "value": 26650,
+        "isBreakout": true
+      },
+      {
+        "query": "iron bird seed",
+        "value": 19550,
+        "isBreakout": true
+      },
+      {
+        "query": "grind rail meaning",
+        "value": 16250,
+        "isBreakout": true
+      },
+      {
+        "query": "tinderbox",
+        "value": 15050,
+        "isBreakout": true
+      },
+      {
+        "query": "earthquake pills",
+        "value": 13650,
+        "isBreakout": true
+      },
+      {
+        "query": "iron bird seed meaning",
+        "value": 13400,
+        "isBreakout": true
+      },
+      {
+        "query": "earthquake pills meaning",
+        "value": 13000,
+        "isBreakout": true
+      },
+      {
+        "query": "matcha flavored minecraft",
+        "value": 11850,
+        "isBreakout": true
+      },
+      {
+        "query": "starbucks banana bread matcha",
+        "value": 11200,
+        "isBreakout": true
+      },
+      {
+        "query": "rocket skates",
+        "value": 10400,
+        "isBreakout": true
+      },
+      {
+        "query": "tinderbox meaning",
+        "value": 6150,
+        "isBreakout": true
+      },
+      {
+        "query": "why buy an expensive matcha cake",
+        "value": 4000,
+        "isBreakout": false
+      },
+      {
+        "query": "iced banana bread matcha",
+        "value": 3200,
+        "isBreakout": false
+      },
+      {
+        "query": "matcha milk phlur",
+        "value": 2750,
+        "isBreakout": false
+      },
+      {
+        "query": "iced dubai chocolate matcha",
+        "value": 1450,
+        "isBreakout": false
+      },
+      {
+        "query": "jade leaf matcha green tea powder",
+        "value": 1300,
+        "isBreakout": false
+      },
+      {
+        "query": "mizu matcha",
+        "value": 1300,
+        "isBreakout": false
+      },
+      {
+        "query": "matcha ice cream near me",
+        "value": 1000,
+        "isBreakout": false
+      },
+      {
+        "query": "recess matcha",
+        "value": 850,
+        "isBreakout": false
+      },
+      {
+        "query": "matcha set kit",
+        "value": 700,
+        "isBreakout": false
+      },
+      {
+        "query": "kfc matcha",
+        "value": 700,
+        "isBreakout": false
+      },
+      {
+        "query": "banana bread matcha",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "query": "how to make iced matcha",
+        "value": 550,
+        "isBreakout": false
+      },
+      {
+        "query": "matsu matcha",
+        "value": 450,
+        "isBreakout": false
+      },
+      {
+        "query": "how to make matcha latte",
+        "value": 170,
+        "isBreakout": false
+      }
+    ],
+    "relatedTopicsStatus": "ok",
+    "relatedTopicsTop": [
+      {
+        "topicId": "/m/06c60c",
+        "topic": "Matcha",
+        "topicType": "Tea",
+        "value": 100
+      },
+      {
+        "topicId": "/m/01nr56",
+        "topic": "Latte",
+        "topicType": "Drink",
+        "value": 10
+      },
+      {
+        "topicId": "/g/11yfcq5r2m",
+        "topic": "Matcha latte",
+        "topicType": "Beverage",
+        "value": 8
+      },
+      {
+        "topicId": "/m/07clx",
+        "topic": "Tea",
+        "topicType": "Beverage",
+        "value": 8
+      },
+      {
+        "topicId": "/m/018c_r",
+        "topic": "Starbucks",
+        "topicType": "Coffee company",
+        "value": 7
+      },
+      {
+        "topicId": "/g/1hdyx4rvg",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 7
+      },
+      {
+        "topicId": "/m/01_7l",
+        "topic": "Caffeine",
+        "topicType": "Drug",
+        "value": 6
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 6
+      },
+      {
+        "topicId": "/m/0gzznm",
+        "topic": "Powder",
+        "topicType": "Topic",
+        "value": 5
+      },
+      {
+        "topicId": "/m/02vqfm",
+        "topic": "Coffee",
+        "topicType": "Beverage",
+        "value": 5
+      },
+      {
+        "topicId": "/m/01tv9",
+        "topic": "Cream",
+        "topicType": "Dairy product",
+        "value": 3
+      },
+      {
+        "topicId": "/m/05kbv1",
+        "topic": "Iced coffee",
+        "topicType": "Coffee",
+        "value": 3
+      },
+      {
+        "topicId": "/m/04zpv",
+        "topic": "Milk",
+        "topicType": "Dairy product",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01mzvs",
+        "topic": "Green tea",
+        "topicType": "Tea",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0cxn2",
+        "topic": "Ice cream",
+        "topicType": "Food",
+        "value": 2
+      },
+      {
+        "topicId": "/m/085jz4",
+        "topic": "Green tea ice cream",
+        "topicType": "Food",
+        "value": 2
+      },
+      {
+        "topicId": "/m/07fbm7",
+        "topic": "Strawberry",
+        "topicType": "Plant",
+        "value": 2
+      },
+      {
+        "topicId": "/m/09qck",
+        "topic": "Banana",
+        "topicType": "Fruit",
+        "value": 2
+      },
+      {
+        "topicId": "/g/11g_k78zq",
+        "topic": "Dunkin' Donuts",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/020fb2",
+        "topic": "Cafe",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/04cym9",
+        "topic": "Banana bread",
+        "topicType": "Bread",
+        "value": 1
+      },
+      {
+        "topicId": "/g/11zjbh30bj",
+        "topic": "Nami Matcha",
+        "topicType": "Topic",
+        "value": 1
+      },
+      {
+        "topicId": "/g/11qrhrgqs2",
+        "topic": "Matcha banana bread",
+        "topicType": "Food",
+        "value": 0
+      },
+      {
+        "topicId": "/m/0dxb5",
+        "topic": "Berry",
+        "topicType": "Fruit",
+        "value": 0
+      },
+      {
+        "topicId": "/m/026pg_9",
+        "topic": "Grind rail",
+        "topicType": "Topic",
+        "value": 0
+      }
+    ],
+    "relatedTopicsRising": [
+      {
+        "topicId": "/m/026pg_9",
+        "topic": "Grind rail",
+        "topicType": "Topic",
+        "value": 28100,
+        "isBreakout": true
+      },
+      {
+        "topicId": "/m/0f25t7",
+        "topic": "Bird food",
+        "topicType": "Topic",
+        "value": 10550,
+        "isBreakout": true
+      },
+      {
+        "topicId": "/g/11zjbh30bj",
+        "topic": "Nami Matcha",
+        "topicType": "Topic",
+        "value": 2100,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/04cym9",
+        "topic": "Banana bread",
+        "topicType": "Bread",
+        "value": 750,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11qrhrgqs2",
+        "topic": "Matcha banana bread",
+        "topicType": "Food",
+        "value": 700,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/0dxb5",
+        "topic": "Berry",
+        "topicType": "Fruit",
+        "value": 350,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/085jz4",
+        "topic": "Green tea ice cream",
+        "topicType": "Food",
+        "value": 180,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 160,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11yfcq5r2m",
+        "topic": "Matcha latte",
+        "topicType": "Beverage",
+        "value": 120,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/01tv9",
+        "topic": "Cream",
+        "topicType": "Dairy product",
+        "value": 100,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/0cxn2",
+        "topic": "Ice cream",
+        "topicType": "Food",
+        "value": 100,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/09qck",
+        "topic": "Banana",
+        "topicType": "Fruit",
+        "value": 90,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/05kbv1",
+        "topic": "Iced coffee",
+        "topicType": "Coffee",
+        "value": 90,
+        "isBreakout": false
+      }
+    ],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "cold brew",
+    "comparisonGroup": null,
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 43,
+    "latestIsPartial": true,
+    "average": 60.6,
+    "peakValue": 100,
+    "peakDate": "2026-06-07",
+    "changePercent": 13.9,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "rising",
+    "scale": "own_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": null,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 36,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 33,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 38,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 38,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 43,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 46,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 43,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 43,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 63,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 59,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 50,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 51,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 52,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 55,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 82,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 84,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 98,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 76,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 63,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 63,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 48,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 47,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 44,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 43,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 38,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 39,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 53,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 47,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 54,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 50,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 46,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 43,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=cold%20brew",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-WY",
+        "geoName": "Wyoming",
+        "value": 100
+      },
+      {
+        "geoCode": "US-KS",
+        "geoName": "Kansas",
+        "value": 51
+      },
+      {
+        "geoCode": "US-CA",
+        "geoName": "California",
+        "value": 30
+      },
+      {
+        "geoCode": "US-IL",
+        "geoName": "Illinois",
+        "value": 28
+      },
+      {
+        "geoCode": "US-DC",
+        "geoName": "District of Columbia",
+        "value": 27
+      },
+      {
+        "geoCode": "US-PA",
+        "geoName": "Pennsylvania",
+        "value": 27
+      },
+      {
+        "geoCode": "US-NY",
+        "geoName": "New York",
+        "value": 27
+      },
+      {
+        "geoCode": "US-MA",
+        "geoName": "Massachusetts",
+        "value": 27
+      },
+      {
+        "geoCode": "US-HI",
+        "geoName": "Hawaii",
+        "value": 26
+      },
+      {
+        "geoCode": "US-AZ",
+        "geoName": "Arizona",
+        "value": 26
+      }
+    ],
+    "relatedQueriesStatus": "ok",
+    "relatedQueriesTop": [
+      {
+        "query": "cold brew coffee",
+        "value": 100
+      },
+      {
+        "query": "how to make cold brew",
+        "value": 38
+      },
+      {
+        "query": "cold brew starbucks",
+        "value": 34
+      },
+      {
+        "query": "how to cold brew coffee",
+        "value": 25
+      },
+      {
+        "query": "cold brew caffeine",
+        "value": 23
+      },
+      {
+        "query": "cold brew tea",
+        "value": 23
+      },
+      {
+        "query": "cold brew concentrate",
+        "value": 22
+      },
+      {
+        "query": "cold brew maker",
+        "value": 21
+      },
+      {
+        "query": "best cold brew",
+        "value": 19
+      },
+      {
+        "query": "espresso cold brew",
+        "value": 18
+      },
+      {
+        "query": "what is cold brew",
+        "value": 16
+      },
+      {
+        "query": "nitro cold brew",
+        "value": 16
+      },
+      {
+        "query": "cold brew coffee maker",
+        "value": 14
+      },
+      {
+        "query": "vanilla cold brew",
+        "value": 14
+      },
+      {
+        "query": "caffeine in cold brew",
+        "value": 12
+      },
+      {
+        "query": "iced coffee",
+        "value": 11
+      },
+      {
+        "query": "cold brew machine",
+        "value": 10
+      },
+      {
+        "query": "best cold brew coffee",
+        "value": 9
+      },
+      {
+        "query": "cold brew stok",
+        "value": 9
+      },
+      {
+        "query": "cold brew recipe",
+        "value": 8
+      },
+      {
+        "query": "cold foam",
+        "value": 8
+      },
+      {
+        "query": "ninja cold brew",
+        "value": 8
+      },
+      {
+        "query": "how much caffeine in cold brew",
+        "value": 7
+      },
+      {
+        "query": "cold brew near me",
+        "value": 7
+      },
+      {
+        "query": "what is a cold brew",
+        "value": 7
+      }
+    ],
+    "relatedQueriesRising": [
+      {
+        "query": "ninja luxe café premier series 3-in-1 espresso coffee & cold brew machine",
+        "value": 5700,
+        "isBreakout": true
+      },
+      {
+        "query": "tiramisu velvet cold brew",
+        "value": 2950,
+        "isBreakout": false
+      },
+      {
+        "query": "espresso machine",
+        "value": 190,
+        "isBreakout": false
+      },
+      {
+        "query": "ninja cold brew",
+        "value": 140,
+        "isBreakout": false
+      },
+      {
+        "query": "how to make cold brew",
+        "value": 130,
+        "isBreakout": false
+      },
+      {
+        "query": "cold brew concentrate",
+        "value": 120,
+        "isBreakout": false
+      },
+      {
+        "query": "cold brew machine",
+        "value": 100,
+        "isBreakout": false
+      },
+      {
+        "query": "how to cold brew coffee",
+        "value": 80,
+        "isBreakout": false
+      },
+      {
+        "query": "cold brew tea",
+        "value": 80,
+        "isBreakout": false
+      },
+      {
+        "query": "cold brew near me",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "cold brew maker",
+        "value": 50,
+        "isBreakout": false
+      }
+    ],
+    "relatedTopicsStatus": "ok",
+    "relatedTopicsTop": [
+      {
+        "topicId": "/g/122z2fx6",
+        "topic": "Cold brew coffee",
+        "topicType": "Coffee drink",
+        "value": 100
+      },
+      {
+        "topicId": "/m/02vqfm",
+        "topic": "Coffee",
+        "topicType": "Beverage",
+        "value": 35
+      },
+      {
+        "topicId": "/m/018c_r",
+        "topic": "Starbucks",
+        "topicType": "Coffee company",
+        "value": 13
+      },
+      {
+        "topicId": "/g/1hdyx4rvg",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 12
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 11
+      },
+      {
+        "topicId": "/m/01_7l",
+        "topic": "Caffeine",
+        "topicType": "Drug",
+        "value": 11
+      },
+      {
+        "topicId": "/m/07clx",
+        "topic": "Tea",
+        "topicType": "Beverage",
+        "value": 9
+      },
+      {
+        "topicId": "/m/034x_z",
+        "topic": "Concentrate",
+        "topicType": "Topic",
+        "value": 8
+      },
+      {
+        "topicId": "/m/01tv9",
+        "topic": "Cream",
+        "topicType": "Dairy product",
+        "value": 7
+      },
+      {
+        "topicId": "/m/0r8m8nn",
+        "topic": "Cold-brewed tea",
+        "topicType": "Drink",
+        "value": 7
+      },
+      {
+        "topicId": "/m/0ctfk",
+        "topic": "Espresso",
+        "topicType": "Coffee",
+        "value": 6
+      },
+      {
+        "topicId": "/m/05kbv1",
+        "topic": "Iced coffee",
+        "topicType": "Coffee",
+        "value": 5
+      },
+      {
+        "topicId": "/m/01wv2",
+        "topic": "Calorie",
+        "topicType": "Topic",
+        "value": 5
+      },
+      {
+        "topicId": "/m/07_rn",
+        "topic": "Vanilla",
+        "topicType": "Food",
+        "value": 5
+      },
+      {
+        "topicId": "/m/01d_x",
+        "topic": "Brewing",
+        "topicType": "Topic",
+        "value": 5
+      },
+      {
+        "topicId": "/g/11g6jr2tv3",
+        "topic": "nitro cold brew coffee",
+        "topicType": "Drink",
+        "value": 4
+      },
+      {
+        "topicId": "/g/11p5rknbwf",
+        "topic": "STōK",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/07xyvk",
+        "topic": "Coffeemaker",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01nr56",
+        "topic": "Latte",
+        "topicType": "Drink",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01nnqh",
+        "topic": "Foam",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/02ccc5",
+        "topic": "Dunkin'",
+        "topicType": "Fast food restaurant chain",
+        "value": 3
+      },
+      {
+        "topicId": "/g/11g_k78zq",
+        "topic": "Dunkin' Donuts",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/06x4c",
+        "topic": "Sugar",
+        "topicType": "Food",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0h55s",
+        "topic": "Caramel",
+        "topicType": "Sugar candy",
+        "value": 2
+      },
+      {
+        "topicId": "/g/11fkyy8bzw",
+        "topic": "7 Brew Coffee",
+        "topicType": "Topic",
+        "value": 2
+      }
+    ],
+    "relatedTopicsRising": [
+      {
+        "topicId": "/g/11mchk7f06",
+        "topic": "Sheepdog Brew Co Cold Brew Concentrate",
+        "topicType": "Topic",
+        "value": 45700,
+        "isBreakout": true
+      },
+      {
+        "topicId": "/g/11xt16pwl9",
+        "topic": "STōK Cold Brew Coffee Not Too Sweet Black",
+        "topicType": "Topic",
+        "value": 4850,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11x1z4y52y",
+        "topic": "La Colombe Cold Brew",
+        "topicType": "Coffee",
+        "value": 4250,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/01d_x",
+        "topic": "Brewing",
+        "topicType": "Topic",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11fkyy8bzw",
+        "topic": "7 Brew Coffee",
+        "topicType": "Topic",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/0r8m8nn",
+        "topic": "Cold-brewed tea",
+        "topicType": "Drink",
+        "value": 190,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/034x_z",
+        "topic": "Concentrate",
+        "topicType": "Topic",
+        "value": 120,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 90,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/07clx",
+        "topic": "Tea",
+        "topicType": "Beverage",
+        "value": 80,
+        "isBreakout": false
+      }
+    ],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "espresso",
+    "comparisonGroup": null,
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 77,
+    "latestIsPartial": true,
+    "average": 65.5,
+    "peakValue": 100,
+    "peakDate": "2026-04-12",
+    "changePercent": 35.9,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "rising",
+    "scale": "own_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": null,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 85,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 56,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 58,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 57,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 58,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 57,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 59,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 56,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 51,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 54,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 53,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 82,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 95,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 83,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 95,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 81,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 84,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 95,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 55,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 53,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 53,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 55,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 54,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 52,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 55,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 59,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 57,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 57,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 52,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 54,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 56,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 54,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 53,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 50,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 52,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 77,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=espresso",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-WY",
+        "geoName": "Wyoming",
+        "value": 100
+      },
+      {
+        "geoCode": "US-WA",
+        "geoName": "Washington",
+        "value": 34
+      },
+      {
+        "geoCode": "US-KS",
+        "geoName": "Kansas",
+        "value": 30
+      },
+      {
+        "geoCode": "US-DC",
+        "geoName": "District of Columbia",
+        "value": 29
+      },
+      {
+        "geoCode": "US-AK",
+        "geoName": "Alaska",
+        "value": 28
+      },
+      {
+        "geoCode": "US-OR",
+        "geoName": "Oregon",
+        "value": 28
+      },
+      {
+        "geoCode": "US-CA",
+        "geoName": "California",
+        "value": 27
+      },
+      {
+        "geoCode": "US-NY",
+        "geoName": "New York",
+        "value": 27
+      },
+      {
+        "geoCode": "US-AZ",
+        "geoName": "Arizona",
+        "value": 27
+      },
+      {
+        "geoCode": "US-MA",
+        "geoName": "Massachusetts",
+        "value": 26
+      }
+    ],
+    "relatedQueriesStatus": "ok",
+    "relatedQueriesTop": [
+      {
+        "query": "espresso machine",
+        "value": 100
+      },
+      {
+        "query": "espresso coffee",
+        "value": 62
+      },
+      {
+        "query": "espresso martini",
+        "value": 27
+      },
+      {
+        "query": "breville",
+        "value": 23
+      },
+      {
+        "query": "breville espresso",
+        "value": 23
+      },
+      {
+        "query": "espresso machine breville",
+        "value": 21
+      },
+      {
+        "query": "espresso caffeine",
+        "value": 20
+      },
+      {
+        "query": "espresso coffee machine",
+        "value": 17
+      },
+      {
+        "query": "coffee machine",
+        "value": 17
+      },
+      {
+        "query": "espresso maker",
+        "value": 16
+      },
+      {
+        "query": "what is espresso",
+        "value": 15
+      },
+      {
+        "query": "starbucks espresso",
+        "value": 15
+      },
+      {
+        "query": "espresso beans",
+        "value": 14
+      },
+      {
+        "query": "shaken espresso",
+        "value": 12
+      },
+      {
+        "query": "nespresso",
+        "value": 11
+      },
+      {
+        "query": "best espresso machine",
+        "value": 11
+      },
+      {
+        "query": "ninja espresso",
+        "value": 11
+      },
+      {
+        "query": "ninja",
+        "value": 11
+      },
+      {
+        "query": "coffee maker",
+        "value": 10
+      },
+      {
+        "query": "espresso cup",
+        "value": 9
+      },
+      {
+        "query": "espresso grinder",
+        "value": 9
+      },
+      {
+        "query": "espresso bar",
+        "value": 9
+      },
+      {
+        "query": "espresso machines",
+        "value": 9
+      },
+      {
+        "query": "how much caffeine in espresso",
+        "value": 9
+      },
+      {
+        "query": "automatic espresso machine",
+        "value": 8
+      }
+    ],
+    "relatedQueriesRising": [
+      {
+        "query": "ninja luxe café premier series 3-in-1 espresso coffee & cold brew machine",
+        "value": 4050,
+        "isBreakout": false
+      },
+      {
+        "query": "new espresso flavored oreo cookies",
+        "value": 2350,
+        "isBreakout": false
+      },
+      {
+        "query": "iced pumpkin cream shaken espresso",
+        "value": 1350,
+        "isBreakout": false
+      },
+      {
+        "query": "best home espresso machines",
+        "value": 850,
+        "isBreakout": false
+      },
+      {
+        "query": "lavazza super crema espresso whole bean coffee",
+        "value": 850,
+        "isBreakout": false
+      },
+      {
+        "query": "de'longhi dedica duo espresso machine",
+        "value": 800,
+        "isBreakout": false
+      },
+      {
+        "query": "chefman 6-in-1 espresso machine",
+        "value": 700,
+        "isBreakout": false
+      },
+      {
+        "query": "nespresso vertuo next coffee and espresso maker",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "query": "fellow series 1 espresso machine",
+        "value": 600,
+        "isBreakout": false
+      },
+      {
+        "query": "de'longhi rivelia automatic espresso machine",
+        "value": 600,
+        "isBreakout": false
+      },
+      {
+        "query": "philips baristina automatic espresso machine",
+        "value": 550,
+        "isBreakout": false
+      },
+      {
+        "query": "kitchenaid semi automatic espresso machine with burr grinder",
+        "value": 500,
+        "isBreakout": false
+      },
+      {
+        "query": "how to descale espresso machine",
+        "value": 450,
+        "isBreakout": false
+      },
+      {
+        "query": "ninja espresso machine",
+        "value": 120,
+        "isBreakout": false
+      },
+      {
+        "query": "automatic espresso machine",
+        "value": 100,
+        "isBreakout": false
+      },
+      {
+        "query": "ninja espresso",
+        "value": 90,
+        "isBreakout": false
+      },
+      {
+        "query": "ninja",
+        "value": 90,
+        "isBreakout": false
+      },
+      {
+        "query": "espresso machines",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "home espresso machine",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "coffee maker",
+        "value": 50,
+        "isBreakout": false
+      },
+      {
+        "query": "espresso bar",
+        "value": 50,
+        "isBreakout": false
+      },
+      {
+        "query": "espresso beans",
+        "value": 40,
+        "isBreakout": false
+      },
+      {
+        "query": "espresso grinder",
+        "value": 40,
+        "isBreakout": false
+      }
+    ],
+    "relatedTopicsStatus": "ok",
+    "relatedTopicsTop": [
+      {
+        "topicId": "/m/0ctfk",
+        "topic": "Espresso",
+        "topicType": "Coffee",
+        "value": 100
+      },
+      {
+        "topicId": "/m/01vk_m",
+        "topic": "Espresso machine",
+        "topicType": "Topic",
+        "value": 33
+      },
+      {
+        "topicId": "/m/0dkw5",
+        "topic": "Machine",
+        "topicType": "Topic",
+        "value": 30
+      },
+      {
+        "topicId": "/m/02vqfm",
+        "topic": "Coffee",
+        "topicType": "Beverage",
+        "value": 22
+      },
+      {
+        "topicId": "/m/01w8pq",
+        "topic": "Martini",
+        "topicType": "Cocktail",
+        "value": 10
+      },
+      {
+        "topicId": "/m/012r5qgb",
+        "topic": "Espresso martini",
+        "topicType": "Cocktail",
+        "value": 10
+      },
+      {
+        "topicId": "/m/01_7l",
+        "topic": "Caffeine",
+        "topicType": "Drug",
+        "value": 8
+      },
+      {
+        "topicId": "/m/0s921fq",
+        "topic": "Breville",
+        "topicType": "Topic",
+        "value": 6
+      },
+      {
+        "topicId": "/m/018c_r",
+        "topic": "Starbucks",
+        "topicType": "Coffee company",
+        "value": 5
+      },
+      {
+        "topicId": "/g/1hdyx4rvg",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 5
+      },
+      {
+        "topicId": "/m/01fp9",
+        "topic": "Bean",
+        "topicType": "Legume",
+        "value": 5
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 4
+      },
+      {
+        "topicId": "/m/0_ftdcx",
+        "topic": "Cup",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/g/11bc6qzgnq",
+        "topic": "De'Longhi",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/07xyvk",
+        "topic": "Coffeemaker",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/08dcs_",
+        "topic": "Nespresso",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/06x4c",
+        "topic": "Sugar",
+        "topicType": "Food",
+        "value": 3
+      },
+      {
+        "topicId": "/g/11bx9mb52d",
+        "topic": "Ninja",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01nr56",
+        "topic": "Latte",
+        "topicType": "Drink",
+        "value": 3
+      },
+      {
+        "topicId": "/m/05bzrs",
+        "topic": "Coffee bean",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/02kr76",
+        "topic": "Brown sugar",
+        "topicType": "Sugar",
+        "value": 2
+      },
+      {
+        "topicId": "/m/0_86vyf",
+        "topic": "Descaling agent",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/05kbv1",
+        "topic": "Iced coffee",
+        "topicType": "Coffee",
+        "value": 2
+      },
+      {
+        "topicId": "/m/07t53r",
+        "topic": "NESCAFÉ",
+        "topicType": "Topic",
+        "value": 2
+      },
+      {
+        "topicId": "/m/04dw6l",
+        "topic": "Grinding machine",
+        "topicType": "Topic",
+        "value": 2
+      }
+    ],
+    "relatedTopicsRising": [
+      {
+        "topicId": "/m/0_86vyf",
+        "topic": "Descaling agent",
+        "topicType": "Topic",
+        "value": 150,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 110,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/05bzrs",
+        "topic": "Coffee bean",
+        "topicType": "Topic",
+        "value": 70,
+        "isBreakout": false
+      }
+    ],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "oat milk",
+    "comparisonGroup": null,
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 59,
+    "latestIsPartial": true,
+    "average": 76.8,
+    "peakValue": 100,
+    "peakDate": "2026-06-07",
+    "changePercent": -1.9,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "stable",
+    "scale": "own_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": null,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 64,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 67,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 87,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 84,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 98,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 92,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 95,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 79,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 82,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 84,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 83,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 82,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 93,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 79,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 67,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 62,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 60,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 63,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 62,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 67,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 63,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 61,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 59,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=oat%20milk",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-WY",
+        "geoName": "Wyoming",
+        "value": 100
+      },
+      {
+        "geoCode": "US-CA",
+        "geoName": "California",
+        "value": 43
+      },
+      {
+        "geoCode": "US-KS",
+        "geoName": "Kansas",
+        "value": 42
+      },
+      {
+        "geoCode": "US-DC",
+        "geoName": "District of Columbia",
+        "value": 38
+      },
+      {
+        "geoCode": "US-NY",
+        "geoName": "New York",
+        "value": 35
+      },
+      {
+        "geoCode": "US-HI",
+        "geoName": "Hawaii",
+        "value": 35
+      },
+      {
+        "geoCode": "US-WA",
+        "geoName": "Washington",
+        "value": 35
+      },
+      {
+        "geoCode": "US-NJ",
+        "geoName": "New Jersey",
+        "value": 33
+      },
+      {
+        "geoCode": "US-IL",
+        "geoName": "Illinois",
+        "value": 33
+      },
+      {
+        "geoCode": "US-RI",
+        "geoName": "Rhode Island",
+        "value": 32
+      }
+    ],
+    "relatedQueriesStatus": "ok",
+    "relatedQueriesTop": [
+      {
+        "query": "how to make oat milk",
+        "value": 100
+      },
+      {
+        "query": "almond milk",
+        "value": 90
+      },
+      {
+        "query": "oat milk calories",
+        "value": 68
+      },
+      {
+        "query": "what is oat milk",
+        "value": 57
+      },
+      {
+        "query": "best oat milk",
+        "value": 54
+      },
+      {
+        "query": "oat milk latte",
+        "value": 47
+      },
+      {
+        "query": "barista oat milk",
+        "value": 44
+      },
+      {
+        "query": "starbucks oat milk",
+        "value": 42
+      },
+      {
+        "query": "oatly oat milk",
+        "value": 32
+      },
+      {
+        "query": "oatly milk",
+        "value": 32
+      },
+      {
+        "query": "oatly",
+        "value": 32
+      },
+      {
+        "query": "oat milk recipe",
+        "value": 31
+      },
+      {
+        "query": "oat milk protein",
+        "value": 29
+      },
+      {
+        "query": "oat milk creamer",
+        "value": 28
+      },
+      {
+        "query": "calories in oat milk",
+        "value": 28
+      },
+      {
+        "query": "vanilla oat milk",
+        "value": 28
+      },
+      {
+        "query": "soy milk",
+        "value": 27
+      },
+      {
+        "query": "whole milk",
+        "value": 26
+      },
+      {
+        "query": "oat milk nutrition",
+        "value": 25
+      },
+      {
+        "query": "organic oat milk",
+        "value": 24
+      },
+      {
+        "query": "califia oat milk",
+        "value": 21
+      },
+      {
+        "query": "oatmilk",
+        "value": 21
+      },
+      {
+        "query": "coconut milk",
+        "value": 21
+      },
+      {
+        "query": "oat milk chocolate",
+        "value": 21
+      },
+      {
+        "query": "almond milk vs oat milk",
+        "value": 20
+      }
+    ],
+    "relatedQueriesRising": [
+      {
+        "query": "oat milk valheim",
+        "value": 3700,
+        "isBreakout": false
+      },
+      {
+        "query": "ninja luxe cafe pro",
+        "value": 3300,
+        "isBreakout": false
+      },
+      {
+        "query": "chobani oat milk discontinued",
+        "value": 2250,
+        "isBreakout": false
+      },
+      {
+        "query": "ninja luxe cafe",
+        "value": 750,
+        "isBreakout": false
+      },
+      {
+        "query": "califia farms barista blend oat milk",
+        "value": 300,
+        "isBreakout": false
+      },
+      {
+        "query": "how to make oat milk",
+        "value": 300,
+        "isBreakout": false
+      },
+      {
+        "query": "aveeno oat milk blend shampoo",
+        "value": 200,
+        "isBreakout": false
+      },
+      {
+        "query": "minor figures barista oat milk",
+        "value": 170,
+        "isBreakout": false
+      },
+      {
+        "query": "klorane dry shampoo with oat milk",
+        "value": 130,
+        "isBreakout": false
+      },
+      {
+        "query": "organic oat milk",
+        "value": 120,
+        "isBreakout": false
+      },
+      {
+        "query": "koatji oat milk",
+        "value": 80,
+        "isBreakout": false
+      },
+      {
+        "query": "oat milk near me",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "califia barista oat milk",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "califia farms oat milk",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "oat milk barista blend",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "oatsome oat milk",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "oat milk maker",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "query": "barista oat milk",
+        "value": 50,
+        "isBreakout": false
+      }
+    ],
+    "relatedTopicsStatus": "ok",
+    "relatedTopicsTop": [
+      {
+        "topicId": "/m/04zpv",
+        "topic": "Milk",
+        "topicType": "Dairy product",
+        "value": 100
+      },
+      {
+        "topicId": "/m/0cl2v",
+        "topic": "Oat",
+        "topicType": "Grass",
+        "value": 98
+      },
+      {
+        "topicId": "/g/11bw4wf0ms",
+        "topic": "Oat Milk",
+        "topicType": "Drink",
+        "value": 96
+      },
+      {
+        "topicId": "/m/0m4v",
+        "topic": "Almond",
+        "topicType": "Food",
+        "value": 11
+      },
+      {
+        "topicId": "/m/03376x",
+        "topic": "Almond milk",
+        "topicType": "Food",
+        "value": 9
+      },
+      {
+        "topicId": "/m/01wv2",
+        "topic": "Calorie",
+        "topicType": "Topic",
+        "value": 9
+      },
+      {
+        "topicId": "/m/01nr56",
+        "topic": "Latte",
+        "topicType": "Drink",
+        "value": 6
+      },
+      {
+        "topicId": "/m/02vqfm",
+        "topic": "Coffee",
+        "topicType": "Beverage",
+        "value": 6
+      },
+      {
+        "topicId": "/m/06x4c",
+        "topic": "Sugar",
+        "topicType": "Food",
+        "value": 5
+      },
+      {
+        "topicId": "/g/1hdyx4rvg",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 5
+      },
+      {
+        "topicId": "/m/018c_r",
+        "topic": "Starbucks",
+        "topicType": "Coffee company",
+        "value": 5
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 4
+      },
+      {
+        "topicId": "/g/11dyl_ck4",
+        "topic": "Oatly",
+        "topicType": "Company",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01tv9",
+        "topic": "Cream",
+        "topicType": "Dairy product",
+        "value": 3
+      },
+      {
+        "topicId": "/g/121d1smg",
+        "topic": "Nutrition",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/g/11g6qkvmzt",
+        "topic": "Oatly",
+        "topicType": "Topic",
+        "value": 3
+      },
+      {
+        "topicId": "/m/01f1n4",
+        "topic": "Barista",
+        "topicType": "Career",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0b7mvf3",
+        "topic": "Protein",
+        "topicType": "Nutrient",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0cpb06",
+        "topic": "Non-dairy creamer",
+        "topicType": "Dairy product",
+        "value": 3
+      },
+      {
+        "topicId": "/g/122pk8gm",
+        "topic": "Whole milk",
+        "topicType": "Milk",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0284d",
+        "topic": "Dairy product",
+        "topicType": "Food",
+        "value": 3
+      },
+      {
+        "topicId": "/m/07_rn",
+        "topic": "Vanilla",
+        "topicType": "Food",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0gyv9",
+        "topic": "Soybean",
+        "topicType": "Food",
+        "value": 3
+      },
+      {
+        "topicId": "/m/0jt3njc",
+        "topic": "Chobani",
+        "topicType": "Company",
+        "value": 2
+      },
+      {
+        "topicId": "/g/11r4qhbljr",
+        "topic": "bad",
+        "topicType": "Topic",
+        "value": 2
+      }
+    ],
+    "relatedTopicsRising": [
+      {
+        "topicId": "/g/11z6cd_tmg",
+        "topic": "Oatly Oat Milk",
+        "topicType": "Oat milk",
+        "value": 37850,
+        "isBreakout": true
+      },
+      {
+        "topicId": "/g/11zc_2w72b",
+        "topic": "Chobani Oat",
+        "topicType": "Oat milk",
+        "value": 32800,
+        "isBreakout": true
+      },
+      {
+        "topicId": "/g/11nql_cp5z",
+        "topic": "Bautura vegetala din ovaz California Barista Blend cu aroma de vanilie",
+        "topicType": "Oat milk",
+        "value": 20150,
+        "isBreakout": true
+      },
+      {
+        "topicId": "/g/11p24x07p2",
+        "topic": "Califia Farms Oat Milk",
+        "topicType": "Topic",
+        "value": 1250,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11wy7r7ck6",
+        "topic": "Califia Farms Vanilla Oat Milk",
+        "topicType": "Oat milk",
+        "value": 900,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11fkyy8bzw",
+        "topic": "7 Brew Coffee",
+        "topicType": "Topic",
+        "value": 650,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11qrhr0swg",
+        "topic": "2% milk",
+        "topicType": "Food",
+        "value": 190,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11bw4slb35",
+        "topic": "Cookie butter",
+        "topicType": "Food",
+        "value": 110,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/0fktr",
+        "topic": "Dairy",
+        "topicType": "Topic",
+        "value": 100,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11qh2qjqs_",
+        "topic": "DUNKIN' Donuts",
+        "topicType": "Topic",
+        "value": 100,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/1ymz7_l96",
+        "topic": "Trader Joe's",
+        "topicType": "Topic",
+        "value": 90,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11yfcq5r2m",
+        "topic": "Matcha latte",
+        "topicType": "Beverage",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/11b6b52x4t",
+        "topic": "Lactose-free milk",
+        "topicType": "Food",
+        "value": 70,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/g/12nwwykv1",
+        "topic": "Starbucks",
+        "topicType": "Topic",
+        "value": 60,
+        "isBreakout": false
+      },
+      {
+        "topicId": "/m/02vxqxj",
+        "topic": "Cocoa powder",
+        "topicType": "Cacao beans",
+        "value": 50,
+        "isBreakout": false
+      }
+    ],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "coffee",
+    "comparisonGroup": [
+      "coffee",
+      "tea",
+      "matcha"
+    ],
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 79,
+    "latestIsPartial": true,
+    "average": 77.4,
+    "peakValue": 100,
+    "peakDate": "2026-04-12",
+    "changePercent": 8.6,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "stable",
+    "scale": "group_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": 100,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 79,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 76,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 68,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 78,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 94,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 95,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 100,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 88,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 86,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 92,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 91,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 87,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 84,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 89,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 90,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 83,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 77,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 76,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 73,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 72,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 75,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 71,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 70,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 66,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 65,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 67,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 69,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 80,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 74,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 79,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=coffee,tea,matcha",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-MT",
+        "geoName": "Montana",
+        "value": 73,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-RI",
+        "geoName": "Rhode Island",
+        "value": 72,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-ND",
+        "geoName": "North Dakota",
+        "value": 71,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-WI",
+        "geoName": "Wisconsin",
+        "value": 70,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-NE",
+        "geoName": "Nebraska",
+        "value": 70,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-TN",
+        "geoName": "Tennessee",
+        "value": 69,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-MN",
+        "geoName": "Minnesota",
+        "value": 69,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-NH",
+        "geoName": "New Hampshire",
+        "value": 69,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-MO",
+        "geoName": "Missouri",
+        "value": 69,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-OH",
+        "geoName": "Ohio",
+        "value": 69,
+        "leadingTerm": "coffee"
+      }
+    ],
+    "relatedQueriesStatus": "not_available_for_groups",
+    "relatedQueriesTop": [],
+    "relatedQueriesRising": [],
+    "relatedTopicsStatus": "not_available_for_groups",
+    "relatedTopicsTop": [],
+    "relatedTopicsRising": [],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "tea",
+    "comparisonGroup": [
+      "coffee",
+      "tea",
+      "matcha"
+    ],
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 35,
+    "latestIsPartial": true,
+    "average": 36.3,
+    "peakValue": 45,
+    "peakDate": "2026-04-05",
+    "changePercent": 2.4,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "stable",
+    "scale": "group_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": 45,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 37,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 36,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 38,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 38,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 37,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 37,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 39,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 37,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 39,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 39,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 39,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 38,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 34,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 35,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 36,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 36,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 42,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 45,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 44,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 42,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 40,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 42,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 42,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 43,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 40,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 39,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 43,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 41,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 41,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 34,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 34,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 37,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 37,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 33,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 34,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 33,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 31,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 31,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 30,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 31,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 33,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 32,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 33,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 31,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 32,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 31,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 32,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 30,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 32,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 31,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 33,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 32,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 35,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=coffee,tea,matcha",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-SD",
+        "geoName": "South Dakota",
+        "value": 44,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-MD",
+        "geoName": "Maryland",
+        "value": 36,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-MS",
+        "geoName": "Mississippi",
+        "value": 36,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-DE",
+        "geoName": "Delaware",
+        "value": 34,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-NY",
+        "geoName": "New York",
+        "value": 33,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-VA",
+        "geoName": "Virginia",
+        "value": 33,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-NM",
+        "geoName": "New Mexico",
+        "value": 33,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-GA",
+        "geoName": "Georgia",
+        "value": 33,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-WV",
+        "geoName": "West Virginia",
+        "value": 33,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-WA",
+        "geoName": "Washington",
+        "value": 32,
+        "leadingTerm": "coffee"
+      }
+    ],
+    "relatedQueriesStatus": "not_available_for_groups",
+    "relatedQueriesTop": [],
+    "relatedQueriesRising": [],
+    "relatedTopicsStatus": "not_available_for_groups",
+    "relatedTopicsTop": [],
+    "relatedTopicsRising": [],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  },
+  {
+    "term": "matcha",
+    "comparisonGroup": [
+      "coffee",
+      "tea",
+      "matcha"
+    ],
+    "geo": "US",
+    "location": "United States",
+    "timeRange": "today 12-m",
+    "category": 0,
+    "property": "web",
+    "language": "en",
+    "status": "ok",
+    "reason": null,
+    "pointCount": 53,
+    "granularity": "week",
+    "latestValue": 6,
+    "latestIsPartial": true,
+    "average": 6.2,
+    "peakValue": 8,
+    "peakDate": "2026-04-05",
+    "changePercent": 5.3,
+    "changeBasis": "last 4 weeks vs previous 4",
+    "trendDirection": "stable",
+    "scale": "group_peak",
+    "precisionWarning": false,
+    "groupPeakRaw": 8,
+    "timeline": [
+      {
+        "date": "2025-12-07",
+        "dateTo": "2025-12-13",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-14",
+        "dateTo": "2025-12-20",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-21",
+        "dateTo": "2025-12-27",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2025-12-28",
+        "dateTo": "2026-01-03",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-04",
+        "dateTo": "2026-01-10",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-11",
+        "dateTo": "2026-01-17",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-18",
+        "dateTo": "2026-01-24",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-01-25",
+        "dateTo": "2026-01-31",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-01",
+        "dateTo": "2026-02-07",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-08",
+        "dateTo": "2026-02-14",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-15",
+        "dateTo": "2026-02-21",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-02-22",
+        "dateTo": "2026-02-28",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-01",
+        "dateTo": "2026-03-07",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-08",
+        "dateTo": "2026-03-14",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-15",
+        "dateTo": "2026-03-21",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-22",
+        "dateTo": "2026-03-28",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-03-29",
+        "dateTo": "2026-04-04",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-05",
+        "dateTo": "2026-04-11",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-12",
+        "dateTo": "2026-04-18",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-19",
+        "dateTo": "2026-04-25",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-04-26",
+        "dateTo": "2026-05-02",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-03",
+        "dateTo": "2026-05-09",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-10",
+        "dateTo": "2026-05-16",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-17",
+        "dateTo": "2026-05-23",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-24",
+        "dateTo": "2026-05-30",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-05-31",
+        "dateTo": "2026-06-06",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-07",
+        "dateTo": "2026-06-13",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-14",
+        "dateTo": "2026-06-20",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-21",
+        "dateTo": "2026-06-27",
+        "value": 8,
+        "isPartial": false
+      },
+      {
+        "date": "2026-06-28",
+        "dateTo": "2026-07-04",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-05",
+        "dateTo": "2026-07-11",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-12",
+        "dateTo": "2026-07-18",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-19",
+        "dateTo": "2026-07-25",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-07-26",
+        "dateTo": "2026-08-01",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-02",
+        "dateTo": "2026-08-08",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-09",
+        "dateTo": "2026-08-15",
+        "value": 7,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-16",
+        "dateTo": "2026-08-22",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-23",
+        "dateTo": "2026-08-29",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-08-30",
+        "dateTo": "2026-09-05",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-06",
+        "dateTo": "2026-09-12",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-13",
+        "dateTo": "2026-09-19",
+        "value": 6,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-20",
+        "dateTo": "2026-09-26",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-09-27",
+        "dateTo": "2026-10-03",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-04",
+        "dateTo": "2026-10-10",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-11",
+        "dateTo": "2026-10-17",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-18",
+        "dateTo": "2026-10-24",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-10-25",
+        "dateTo": "2026-10-31",
+        "value": 4,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-01",
+        "dateTo": "2026-11-07",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-08",
+        "dateTo": "2026-11-14",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-15",
+        "dateTo": "2026-11-21",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-22",
+        "dateTo": "2026-11-28",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-11-29",
+        "dateTo": "2026-12-05",
+        "value": 5,
+        "isPartial": false
+      },
+      {
+        "date": "2026-12-06",
+        "dateTo": "2026-12-12",
+        "value": 6,
+        "isPartial": true
+      }
+    ],
+    "checkUrl": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=coffee,tea,matcha",
+    "regionStatus": "ok",
+    "regionResolution": "subregion",
+    "regionCount": 51,
+    "regions": [
+      {
+        "geoCode": "US-HI",
+        "geoName": "Hawaii",
+        "value": 8,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-CA",
+        "geoName": "California",
+        "value": 8,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-NV",
+        "geoName": "Nevada",
+        "value": 6,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-DC",
+        "geoName": "District of Columbia",
+        "value": 5,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-OR",
+        "geoName": "Oregon",
+        "value": 5,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-MA",
+        "geoName": "Massachusetts",
+        "value": 5,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-AZ",
+        "geoName": "Arizona",
+        "value": 5,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-NY",
+        "geoName": "New York",
+        "value": 5,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-WA",
+        "geoName": "Washington",
+        "value": 5,
+        "leadingTerm": "coffee"
+      },
+      {
+        "geoCode": "US-TX",
+        "geoName": "Texas",
+        "value": 5,
+        "leadingTerm": "coffee"
+      }
+    ],
+    "relatedQueriesStatus": "not_available_for_groups",
+    "relatedQueriesTop": [],
+    "relatedQueriesRising": [],
+    "relatedTopicsStatus": "not_available_for_groups",
+    "relatedTopicsTop": [],
+    "relatedTopicsRising": [],
+    "provider": "dataforseo",
+    "observedAt": "2026-12-07T12:52:25.200Z"
+  }
+]
